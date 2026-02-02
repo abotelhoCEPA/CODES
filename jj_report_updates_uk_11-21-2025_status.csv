@@ -1,0 +1,37 @@
+Usuário;First Name;Last Name;Cost;Driver Title;wwid;Mail;Country;MRC Name;MRC Code;ID_Manager;Department;Consultation date;License Points;Status
+418022;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/20/2025;0;"Erro: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6e6a2a235
+	0x7ff6e6782630
+	0x7ff6e65116dd
+	0x7ff6e656a27e
+	0x7ff6e656a58c
+	0x7ff6e65bed77
+	0x7ff6e65bbaba
+	0x7ff6e655b0ed
+	0x7ff6e655bf63
+	0x7ff6e6a55d60
+	0x7ff6e6a4fe8a
+	0x7ff6e6a71005
+	0x7ff6e679d71e
+	0x7ff6e67a4e1f
+	0x7ff6e678b7c4
+	0x7ff6e678b97f
+	0x7ff6e67718e8
+	0x7ffdedb6e8d7
+	0x7ffdee22c53c
+"
+417131;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/12/2024;0;Sucesso
+417994;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/24/2025;0;Sucesso
+417023;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/22/2024;0;Sucesso
+418863;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/30/2024;0;Sucesso
+417700;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/20/2024;0;Sucesso
+417473;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/03/2025;0;Sucesso
+417506;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/12/2024;0;Sucesso
+423282;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;04/14/2025;0;Sucesso
+418224;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;05/13/2025;0;Sucesso
+418362;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/07/2024;0;Sucesso
+430069;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;12/23/2024;3;Sucesso
+446484;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/02/2025;0;Sucesso
+417130;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/15/2025;0;Sucesso

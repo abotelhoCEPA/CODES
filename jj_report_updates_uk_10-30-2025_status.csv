@@ -1,0 +1,938 @@
+Usuário;First Name;Last Name;Cost;Driver Title;wwid;Mail;Country;MRC Name;MRC Code;ID_Manager;Department;Consultation date;License Points;Status
+448922;nan;nan;nan;nan;nan;nan;;J&J Med Switzerland;4840;nan;nan;nan;nan;Sucesso
+448893;nan;nan;nan;nan;nan;nan;;Jan-Cil Zug;4690;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448895;nan;nan;nan;nan;nan;nan;;Jan-Cil Switzerland;2655;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448906;nan;nan;nan;nan;nan;nan;;J&J Med Switzerland;4840;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448921;nan;nan;nan;nan;nan;nan;;Abiomed EMEA;2635;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448909;nan;nan;nan;nan;nan;nan;;J&J Med Switzerland;4840;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448903;nan;nan;nan;nan;nan;nan;;Abiomed EMEA;2635;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448894;nan;nan;nan;nan;nan;nan;;Jan-Cil Switzerland;2655;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448908;nan;nan;nan;nan;nan;nan;;J&J Med Switzerland;4840;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448907;nan;nan;nan;nan;nan;nan;;J&J Med Switzerland;4840;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448904;nan;nan;nan;nan;nan;nan;;J&J Med Switzerland;4840;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448919;nan;nan;nan;nan;nan;nan;;J&J Med Switzerland;4840;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448896;nan;nan;nan;nan;nan;nan;;Jan-Cil Zug;4690;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448910;nan;nan;nan;nan;nan;nan;;J&J Med Switzerland;4840;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448911;nan;nan;nan;nan;nan;nan;;Synthes Switzerland;2716;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448920;nan;nan;nan;nan;nan;nan;;J&J Med Switzerland;4840;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+449029;nan;nan;nan;nan;nan;nan;;J&J Med Switzerland;4840;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448913;nan;nan;nan;nan;nan;nan;;Jan-Cil Switzerland;2655;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448899;nan;nan;nan;nan;nan;nan;;Jan-Cil Switzerland;2655;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448916;nan;nan;nan;nan;nan;nan;;Actelion R&D CH;2669;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448902;nan;nan;nan;nan;nan;nan;;Synthes Regional Office EMEA;2663;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448976;nan;nan;nan;nan;nan;nan;;Jan-Cil Switzerland;2655;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448918;nan;nan;nan;nan;nan;nan;;Jan-Cil Zug;4690;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448952;nan;nan;nan;nan;nan;nan;;Janssen Operations Switzerland;4680;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448925;nan;nan;nan;nan;nan;nan;;Jan-Cil Zug;4690;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448917;nan;nan;nan;nan;nan;nan;;Vistakon Switzerland;4842;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448901;nan;nan;nan;nan;nan;nan;;Jan-Cil Switzerland;2655;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448897;nan;nan;nan;nan;nan;nan;;Jan-Cil Zug;4690;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448924;nan;nan;nan;nan;nan;nan;;J&J Med Switzerland;4840;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448934;nan;nan;nan;nan;nan;nan;;J&J Med Switzerland;4840;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448926;nan;nan;nan;nan;nan;nan;;Jan-Cil Switzerland;2655;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448923;nan;nan;nan;nan;nan;nan;;J&J Med Switzerland;4840;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448912;nan;nan;nan;nan;nan;nan;;Jan-Cil Zug;4690;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448915;nan;nan;nan;nan;nan;nan;;Actelion R&D CH;2669;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448892;nan;nan;nan;nan;nan;nan;;J&J Med Switzerland;4840;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448900;nan;nan;nan;nan;nan;nan;;Jan-Cil Switzerland;2655;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448905;nan;nan;nan;nan;nan;nan;;J&J Med Switzerland;4840;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448914;nan;nan;nan;nan;nan;nan;;Jan-Cil Switzerland;2655;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+448898;nan;nan;nan;nan;nan;nan;;Jan-Cil Switzerland;2655;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+449025;nan;nan;nan;nan;nan;nan;;Abiomed EMEA;2635;nan;nan;nan;nan;"Erro: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6b895e8e5+80021]
+	GetHandleVerifier [0x0x7ff6b895e940+80112]
+	(No symbol) [0x0x7ff6b86e060f]
+	(No symbol) [0x0x7ff6b86b82f1]
+	(No symbol) [0x0x7ff6b87688be]
+	(No symbol) [0x0x7ff6b8788fa2]
+	(No symbol) [0x0x7ff6b8761003]
+	(No symbol) [0x0x7ff6b87295d1]
+	(No symbol) [0x0x7ff6b872a3f3]
+	GetHandleVerifier [0x0x7ff6b8c1dc7d+2960429]
+	GetHandleVerifier [0x0x7ff6b8c17f3a+2936554]
+	GetHandleVerifier [0x0x7ff6b8c38977+3070247]
+	GetHandleVerifier [0x0x7ff6b89783ce+185214]
+	GetHandleVerifier [0x0x7ff6b897fe1f+216527]
+	GetHandleVerifier [0x0x7ff6b8967b24+117460]
+	GetHandleVerifier [0x0x7ff6b8967cdf+117903]
+	GetHandleVerifier [0x0x7ff6b894dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"

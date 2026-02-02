@@ -1,0 +1,50 @@
+Usuário;First Name;Last Name;Cost;Driver Title;wwid;Mail;Country;MRC Name;MRC Code;ID_Manager;Department;Consultation date;License Points;Status
+418285;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/02/2025;0;"Erro: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ad00e8e5+80021]
+	GetHandleVerifier [0x0x7ff7ad00e940+80112]
+	(No symbol) [0x0x7ff7acd9060f]
+	(No symbol) [0x0x7ff7acde8854]
+	(No symbol) [0x0x7ff7acde8b1c]
+	(No symbol) [0x0x7ff7ace3c927]
+	(No symbol) [0x0x7ff7ace1126f]
+	(No symbol) [0x0x7ff7ace3968a]
+	(No symbol) [0x0x7ff7ace11003]
+	(No symbol) [0x0x7ff7acdd95d1]
+	(No symbol) [0x0x7ff7acdda3f3]
+	GetHandleVerifier [0x0x7ff7ad2cdc7d+2960429]
+	GetHandleVerifier [0x0x7ff7ad2c7f3a+2936554]
+	GetHandleVerifier [0x0x7ff7ad2e8977+3070247]
+	GetHandleVerifier [0x0x7ff7ad0283ce+185214]
+	GetHandleVerifier [0x0x7ff7ad02fe1f+216527]
+	GetHandleVerifier [0x0x7ff7ad017b24+117460]
+	GetHandleVerifier [0x0x7ff7ad017cdf+117903]
+	GetHandleVerifier [0x0x7ff7acffdbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8f7bde8d7+23]
+	RtlUserThreadStart [0x0x7ff8f8e4c53c+44]
+"
+418211;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/02/2025;0;Sucesso
+417945;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/01/2025;0;Sucesso
+418170;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/02/2025;0;Sucesso
+418520;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/01/2025;0;Sucesso
+434323;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/09/2025;0;Sucesso
+442479;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/07/2025;3;Sucesso
+441244;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/01/2025;0;Sucesso
+446517;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/02/2025;0;Sucesso
+440681;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/11/2025;0;Sucesso
+446066;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/02/2025;0;Sucesso
+445212;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/04/2025;0;Sucesso
+444457;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/02/2025;0;Sucesso
+438183;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/03/2025;0;Sucesso
+423321;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/03/2025;0;Sucesso
+423295;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/09/2025;6;Sucesso
+434324;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/02/2025;0;Sucesso
+442408;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/02/2025;0;Sucesso
+434514;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/02/2025;0;Sucesso
+434282;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/11/2025;0;Sucesso
+423281;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/02/2025;6;Sucesso
+442410;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/12/2025;3;Sucesso
+445214;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/06/2025;0;Sucesso
+438181;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/02/2025;0;Sucesso
+417019;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/02/2025;0;Sucesso
+431457;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/02/2025;9;Sucesso

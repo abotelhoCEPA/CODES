@@ -1,0 +1,834 @@
+Usuário;First Name;Last Name;Cost;Driver Title;wwid;Mail;Country;MRC Name;MRC Code;ID_Manager;Department;Consultation date;License Points;Status
+418790;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/20/2025;0;Sucesso
+417185;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/27/2025;3;Sucesso
+417167;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418646;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/19/2025;3;Sucesso
+417929;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/26/2025;0;Sucesso
+417406;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/01/2025;0;Sucesso
+418547;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/21/2025;0;Sucesso
+418606;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+417270;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;3;Sucesso
+417333;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/28/2025;0;Sucesso
+418080;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+417757;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/21/2025;0;Sucesso
+426756;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;03/06/2025;0;Sucesso
+417160;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/28/2025;0;Sucesso
+417608;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418693;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417391;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+418169;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417226;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418860;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/28/2025;0;Sucesso
+418791;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Erro: HTTPConnectionPool(host='localhost', port=57968): Read timed out. (read timeout=120)
+418450;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;05/13/2025;0;"Erro: Alert Text: driver.error.invalidcomment
+Message: unexpected alert open: {Alert text : driver.error.invalidcomment}
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff629e8e8e5+80021]
+	GetHandleVerifier [0x0x7ff629e8e940+80112]
+	(No symbol) [0x0x7ff629c1060f]
+	(No symbol) [0x0x7ff629cba131]
+	(No symbol) [0x0x7ff629c91003]
+	(No symbol) [0x0x7ff629c595d1]
+	(No symbol) [0x0x7ff629c5a3f3]
+	GetHandleVerifier [0x0x7ff62a14dc7d+2960429]
+	GetHandleVerifier [0x0x7ff62a147f3a+2936554]
+	GetHandleVerifier [0x0x7ff62a168977+3070247]
+	GetHandleVerifier [0x0x7ff629ea83ce+185214]
+	GetHandleVerifier [0x0x7ff629eafe1f+216527]
+	GetHandleVerifier [0x0x7ff629e97b24+117460]
+	GetHandleVerifier [0x0x7ff629e97cdf+117903]
+	GetHandleVerifier [0x0x7ff629e7dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff827bfe8d7+23]
+	RtlUserThreadStart [0x0x7ff82956c53c+44]
+"
+417425;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417044;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+418395;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;04/10/2025;3;Sucesso
+418463;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/10/2025;0;Sucesso
+418145;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/10/2025;0;Sucesso
+417521;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/02/2025;0;Sucesso
+418006;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;04/10/2025;0;Sucesso
+418607;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;11/10/2025;6;Sucesso
+418068;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+418504;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/27/2025;0;Sucesso
+417694;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+417691;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;03/10/2025;0;Sucesso
+417149;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/13/2025;0;Sucesso
+418742;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418631;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417169;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/18/2025;0;Sucesso
+417544;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+417907;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;"Erro: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff629e8e8e5+80021]
+	GetHandleVerifier [0x0x7ff629e8e940+80112]
+	(No symbol) [0x0x7ff629c1060f]
+	(No symbol) [0x0x7ff629c68854]
+	(No symbol) [0x0x7ff629c68b1c]
+	(No symbol) [0x0x7ff629cbc927]
+	(No symbol) [0x0x7ff629c9126f]
+	(No symbol) [0x0x7ff629cb968a]
+	(No symbol) [0x0x7ff629c91003]
+	(No symbol) [0x0x7ff629c595d1]
+	(No symbol) [0x0x7ff629c5a3f3]
+	GetHandleVerifier [0x0x7ff62a14dc7d+2960429]
+	GetHandleVerifier [0x0x7ff62a147f3a+2936554]
+	GetHandleVerifier [0x0x7ff62a168977+3070247]
+	GetHandleVerifier [0x0x7ff629ea83ce+185214]
+	GetHandleVerifier [0x0x7ff629eafe1f+216527]
+	GetHandleVerifier [0x0x7ff629e97b24+117460]
+	GetHandleVerifier [0x0x7ff629e97cdf+117903]
+	GetHandleVerifier [0x0x7ff629e7dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff827bfe8d7+23]
+	RtlUserThreadStart [0x0x7ff82956c53c+44]
+"
+417168;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+417136;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+417230;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+417212;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;06/01/2025;0;Sucesso
+417984;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/19/2025;0;Sucesso
+418511;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+417392;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/27/2025;0;Sucesso
+418340;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/22/2025;0;Sucesso
+418695;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+418357;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+417447;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;03/02/2025;0;Sucesso
+418073;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+418007;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;3;Sucesso
+417446;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+417841;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+417695;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;6;Sucesso
+418213;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+417362;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+423277;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+417298;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418743;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/10/2025;0;Sucesso
+423356;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417653;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+417554;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/10/2025;0;Sucesso
+418058;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;07/07/2025;0;Sucesso
+418341;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/20/2025;0;Sucesso
+417944;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/28/2025;0;Sucesso
+417099;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+417314;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+417945;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/09/2025;0;Sucesso
+417662;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;3;Sucesso
+418170;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/01/2025;0;Sucesso
+417266;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417501;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418520;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+418677;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/20/2025;0;Sucesso
+417247;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+417616;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+417735;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/15/2025;0;Sucesso
+418257;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+418131;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+418352;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;03/01/2025;0;Sucesso
+417685;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417205;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/21/2025;0;Sucesso
+417323;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+417403;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/26/2025;0;Sucesso
+418138;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+417725;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+417137;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+417322;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/22/2025;0;Sucesso
+417684;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+417571;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/27/2025;0;Sucesso
+418061;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+417078;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;11/04/2025;0;Sucesso
+417910;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/20/2025;0;Sucesso
+417166;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+418350;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417029;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;3;Sucesso
+418123;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+418318;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+418215;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+418430;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418748;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/22/2025;0;Sucesso
+418667;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/01/2025;0;Sucesso
+418680;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/13/2025;0;Sucesso
+418300;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;03/06/2025;0;Sucesso
+418404;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;03/10/2025;0;Sucesso
+417769;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+417448;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+418471;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+417430;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+418124;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/22/2025;0;Sucesso
+418647;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/19/2025;0;Sucesso
+418649;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;05/10/2025;0;Sucesso
+418751;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418008;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/10/2025;0;Sucesso
+417846;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;3;Sucesso
+418814;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+417291;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418534;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+417517;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;3;Sucesso
+417213;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+417483;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+426775;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+418098;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+417594;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+417626;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;06/01/2025;0;Sucesso
+417985;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/23/2025;0;Sucesso
+417156;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/10/2025;0;Sucesso
+417227;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;3;Sucesso
+417621;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/01/2025;0;Sucesso
+417654;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/13/2025;0;Sucesso
+417922;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;05/29/2025;0;Sucesso
+418146;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;3;"Erro: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff629e8e8e5+80021]
+	GetHandleVerifier [0x0x7ff629e8e940+80112]
+	(No symbol) [0x0x7ff629c1060f]
+	(No symbol) [0x0x7ff629c68854]
+	(No symbol) [0x0x7ff629c68b1c]
+	(No symbol) [0x0x7ff629cbc927]
+	(No symbol) [0x0x7ff629c9126f]
+	(No symbol) [0x0x7ff629cb968a]
+	(No symbol) [0x0x7ff629c91003]
+	(No symbol) [0x0x7ff629c595d1]
+	(No symbol) [0x0x7ff629c5a3f3]
+	GetHandleVerifier [0x0x7ff62a14dc7d+2960429]
+	GetHandleVerifier [0x0x7ff62a147f3a+2936554]
+	GetHandleVerifier [0x0x7ff62a168977+3070247]
+	GetHandleVerifier [0x0x7ff629ea83ce+185214]
+	GetHandleVerifier [0x0x7ff629eafe1f+216527]
+	GetHandleVerifier [0x0x7ff629e97b24+117460]
+	GetHandleVerifier [0x0x7ff629e97cdf+117903]
+	GetHandleVerifier [0x0x7ff629e7dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff827bfe8d7+23]
+	RtlUserThreadStart [0x0x7ff82956c53c+44]
+"
+417469;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+418072;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/21/2025;3;Sucesso
+417198;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+418696;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/20/2025;0;Sucesso
+417478;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/01/2025;0;Sucesso
+418223;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+418229;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+417074;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+418578;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;11/10/2025;3;Sucesso
+418666;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417876;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/01/2025;0;Sucesso
+426764;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;9;Sucesso
+417421;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/01/2025;0;Sucesso
+417431;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+418765;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+418570;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;3;Sucesso
+417276;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+417539;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+417548;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+423278;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;04/10/2025;0;Sucesso
+418744;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417139;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418325;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418461;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+417794;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418125;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/18/2025;0;Sucesso
+418668;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418517;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417850;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+423298;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;3;Sucesso
+418650;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417692;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418720;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;03/10/2025;0;Sucesso
+417350;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/18/2025;0;Sucesso
+418290;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+418002;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;11/10/2025;0;Sucesso
+417780;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;04/15/2025;0;Sucesso
+418478;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/26/2025;0;Sucesso
+417916;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;11/06/2025;0;Sucesso
+417416;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/04/2025;0;Sucesso
+426755;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/21/2025;0;Sucesso
+418361;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;04/03/2025;0;Sucesso
+417671;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+417937;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/21/2025;0;Sucesso
+417428;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+417913;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/21/2025;0;Sucesso
+418464;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+417463;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417825;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/21/2025;0;Sucesso
+417182;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+417504;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/17/2025;0;Sucesso
+418446;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417602;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;3;Sucesso
+418867;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;3;Sucesso
+418495;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417789;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;03/03/2025;0;Sucesso
+423264;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/22/2025;3;Sucesso
+417784;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/30/2025;3;Sucesso
+417089;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418527;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;06/01/2025;0;Sucesso
+417277;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+417292;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+417682;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417885;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+418532;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+417889;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418270;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/01/2025;0;Sucesso
+418356;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+417124;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/18/2025;0;Sucesso
+417844;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+418608;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+417728;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+418126;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+418651;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+418775;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418095;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/28/2025;0;Sucesso
+418576;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/05/2025;0;Sucesso
+426779;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/30/2025;0;Sucesso
+418724;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/23/2025;3;Sucesso
+418756;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/30/2025;0;Sucesso
+418855;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;07/10/2025;0;Sucesso
+417372;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/21/2025;0;Sucesso
+417507;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;3;Sucesso
+417737;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/10/2025;0;Sucesso
+418343;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+417163;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417711;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+417055;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+417933;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/26/2025;0;Sucesso
+418592;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+428700;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/16/2025;0;Sucesso
+417048;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/19/2025;0;Sucesso
+417783;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+418051;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/26/2025;0;Sucesso
+426773;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+417195;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/20/2025;0;Sucesso
+417010;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;3;Sucesso
+417970;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+417877;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418697;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418276;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/26/2025;0;Sucesso
+417878;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/20/2025;0;Sucesso
+417462;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/06/2025;3;Sucesso
+417472;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;06/25/2025;7;Sucesso
+418009;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;12/10/2025;0;Sucesso
+418401;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/22/2025;0;Sucesso
+417084;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/18/2025;0;Sucesso
+417460;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/10/2025;3;Sucesso
+417932;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+418238;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/19/2025;0;Sucesso
+417605;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;05/21/2025;0;Sucesso
+417862;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/22/2025;0;Sucesso
+417396;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+417645;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/22/2025;0;Sucesso
+417304;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417157;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;07/01/2025;0;Sucesso
+417499;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;11/06/2025;6;Sucesso
+418405;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+423305;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/23/2025;6;Sucesso
+417146;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;3;Sucesso
+418603;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+417713;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+418081;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/23/2025;0;Sucesso
+417231;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/20/2025;0;Sucesso
+418155;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;04/02/2025;0;Sucesso
+417171;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/18/2025;0;Sucesso
+417475;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/10/2025;0;Sucesso
+417790;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418473;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418194;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418580;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417797;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;06/05/2025;0;Sucesso
+417208;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;04/10/2025;0;Sucesso
+426759;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+418549;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+423324;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+417409;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/28/2025;0;Sucesso
+417368;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+417892;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/27/2025;0;Sucesso
+417673;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+426778;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;3;Sucesso
+418397;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418505;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+418293;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418845;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;"Erro: Alert Text: generic.driver.driverdata.firstNameInvalid
+Message: unexpected alert open: {Alert text : generic.driver.driverdata.firstNameInvalid}
+  (Session info: chrome=141.0.7390.123)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff629e8e8e5+80021]
+	GetHandleVerifier [0x0x7ff629e8e940+80112]
+	(No symbol) [0x0x7ff629c1060f]
+	(No symbol) [0x0x7ff629cba131]
+	(No symbol) [0x0x7ff629c91003]
+	(No symbol) [0x0x7ff629c595d1]
+	(No symbol) [0x0x7ff629c5a3f3]
+	GetHandleVerifier [0x0x7ff62a14dc7d+2960429]
+	GetHandleVerifier [0x0x7ff62a147f3a+2936554]
+	GetHandleVerifier [0x0x7ff62a168977+3070247]
+	GetHandleVerifier [0x0x7ff629ea83ce+185214]
+	GetHandleVerifier [0x0x7ff629eafe1f+216527]
+	GetHandleVerifier [0x0x7ff629e97b24+117460]
+	GetHandleVerifier [0x0x7ff629e97cdf+117903]
+	GetHandleVerifier [0x0x7ff629e7dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff827bfe8d7+23]
+	RtlUserThreadStart [0x0x7ff82956c53c+44]
+"
+418171;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/20/2025;0;Sucesso
+418698;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/10/2025;0;Sucesso
+418735;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/20/2025;0;Sucesso
+417950;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+418820;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/22/2025;0;Sucesso
+417632;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/13/2025;0;Sucesso
+418447;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+418448;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+417129;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+417057;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;04/10/2025;0;Sucesso
+418551;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+418776;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/10/2025;0;Sucesso
+417369;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/04/2025;3;Sucesso
+417726;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418585;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+417330;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+418737;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/15/2025;0;Sucesso
+417219;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;11/10/2025;0;Sucesso
+417741;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+417188;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+418492;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417777;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+418641;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/28/2025;0;Sucesso
+417833;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+418434;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+417100;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+417576;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+417776;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;05/10/2025;0;Sucesso
+417968;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+417879;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/15/2025;3;Sucesso
+418296;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+418414;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+428696;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;6;Sucesso
+418655;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/20/2025;0;Sucesso
+417087;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418470;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+426670;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418793;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418800;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418766;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+417347;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+417050;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;04/07/2025;0;Sucesso
+426748;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+418493;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;05/19/2025;0;Sucesso
+417837;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+418191;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+426772;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+417268;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417419;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+418132;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/13/2025;0;Sucesso
+418420;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+417436;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+417361;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+417140;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;07/24/2025;0;Sucesso
+418788;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/13/2025;0;Sucesso
+417617;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+417228;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/16/2025;0;Sucesso
+418021;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;06/01/2025;0;Sucesso
+417457;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+418642;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+426770;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+417353;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+417977;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/30/2025;0;Sucesso
+418010;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+417332;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/18/2025;3;Sucesso
+417516;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+418513;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417946;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418108;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+418826;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/18/2025;0;Sucesso
+418552;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+417030;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+418110;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/20/2025;0;Sucesso
+418096;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;06/01/2025;3;Sucesso
+418333;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+418817;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418127;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+423314;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;3;Sucesso
+417418;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;3;Sucesso
+417045;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/13/2025;3;Sucesso
+418248;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;3;Sucesso
+417891;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/18/2025;0;Sucesso
+426777;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;5;Sucesso
+418827;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418781;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418273;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418452;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/23/2025;0;Sucesso
+418640;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/10/2025;0;Sucesso
+418671;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/30/2025;0;Sucesso
+418629;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/22/2025;0;Sucesso
+417643;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;04/10/2025;12;Sucesso
+417321;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/03/2025;0;Sucesso
+418652;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+418701;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+418785;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/02/2025;3;Sucesso
+418828;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/19/2025;0;Sucesso
+418833;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+423228;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;05/06/2025;6;Sucesso
+417381;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/23/2025;0;Sucesso
+418661;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/28/2025;0;Sucesso
+418457;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+426745;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418232;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/30/2025;0;Sucesso
+418069;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+418266;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/30/2025;0;Sucesso
+417225;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417329;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;05/16/2025;0;Sucesso
+417637;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/21/2025;0;Sucesso
+417076;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+418864;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+417719;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417531;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;04/10/2025;0;Sucesso
+417526;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+418195;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;0;Sucesso
+418614;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;04/24/2025;0;Sucesso
+418829;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+417701;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418409;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;11/10/2025;0;Sucesso
+417251;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+418239;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/26/2025;0;Sucesso
+418011;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+417851;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+423322;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;03/25/2025;0;Sucesso
+418609;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/15/2025;0;Sucesso
+423280;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/24/2025;4;Sucesso
+417054;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+417923;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+423235;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/21/2025;0;Sucesso
+418048;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+417172;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+418070;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/19/2025;0;Sucesso
+417310;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+417070;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417734;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/26/2025;0;Sucesso
+418220;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+417880;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+417263;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+417730;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/28/2025;0;Sucesso
+417093;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/22/2025;0;Sucesso
+418804;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+417312;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;"Erro: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff629e8e8e5+80021]
+	GetHandleVerifier [0x0x7ff629e8e940+80112]
+	(No symbol) [0x0x7ff629c1060f]
+	(No symbol) [0x0x7ff629c68854]
+	(No symbol) [0x0x7ff629c68b1c]
+	(No symbol) [0x0x7ff629cbc927]
+	(No symbol) [0x0x7ff629c9126f]
+	(No symbol) [0x0x7ff629cb968a]
+	(No symbol) [0x0x7ff629c91003]
+	(No symbol) [0x0x7ff629c595d1]
+	(No symbol) [0x0x7ff629c5a3f3]
+	GetHandleVerifier [0x0x7ff62a14dc7d+2960429]
+	GetHandleVerifier [0x0x7ff62a147f3a+2936554]
+	GetHandleVerifier [0x0x7ff62a168977+3070247]
+	GetHandleVerifier [0x0x7ff629ea83ce+185214]
+	GetHandleVerifier [0x0x7ff629eafe1f+216527]
+	GetHandleVerifier [0x0x7ff629e97b24+117460]
+	GetHandleVerifier [0x0x7ff629e97cdf+117903]
+	GetHandleVerifier [0x0x7ff629e7dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff827bfe8d7+23]
+	RtlUserThreadStart [0x0x7ff82956c53c+44]
+"
+418233;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418166;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+417566;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+418467;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418612;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418398;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;11/10/2025;0;Sucesso
+418530;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/10/2025;0;Sucesso
+417912;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;12/10/2025;3;Sucesso
+418036;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+418052;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;6;Sucesso
+418465;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/26/2025;0;Sucesso
+417764;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/25/2025;0;Sucesso
+417363;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/27/2025;0;Sucesso
+418204;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/19/2025;0;Sucesso
+417471;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+418246;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+417674;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+418255;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418841;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;07/10/2025;0;Sucesso
+423244;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417144;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+417170;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/26/2025;0;Sucesso
+418082;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/18/2025;0;Sucesso
+418431;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+417498;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/27/2025;0;Sucesso
+417987;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/20/2025;0;Sucesso
+417800;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418797;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/20/2025;0;Sucesso
+426771;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;3;Sucesso
+417357;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+417966;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418020;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;6;Sucesso
+418071;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418778;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;04/10/2025;0;Sucesso
+417110;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/10/2025;0;Sucesso
+418044;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+417487;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;03/01/2025;3;Sucesso
+418839;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/30/2025;0;Sucesso
+418140;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;06/01/2025;0;Sucesso
+417934;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+417267;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;3;Sucesso
+418684;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+426783;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+418579;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;6;Sucesso
+418808;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/28/2025;3;Sucesso
+418039;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418251;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+418062;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;"Erro: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff629e8e8e5+80021]
+	GetHandleVerifier [0x0x7ff629e8e940+80112]
+	(No symbol) [0x0x7ff629c1060f]
+	(No symbol) [0x0x7ff629c68854]
+	(No symbol) [0x0x7ff629c68b1c]
+	(No symbol) [0x0x7ff629cbc927]
+	(No symbol) [0x0x7ff629c9126f]
+	(No symbol) [0x0x7ff629cb968a]
+	(No symbol) [0x0x7ff629c91003]
+	(No symbol) [0x0x7ff629c595d1]
+	(No symbol) [0x0x7ff629c5a3f3]
+	GetHandleVerifier [0x0x7ff62a14dc7d+2960429]
+	GetHandleVerifier [0x0x7ff62a147f3a+2936554]
+	GetHandleVerifier [0x0x7ff62a168977+3070247]
+	GetHandleVerifier [0x0x7ff629ea83ce+185214]
+	GetHandleVerifier [0x0x7ff629eafe1f+216527]
+	GetHandleVerifier [0x0x7ff629e97b24+117460]
+	GetHandleVerifier [0x0x7ff629e97cdf+117903]
+	GetHandleVerifier [0x0x7ff629e7dbb8+11112]
+	BaseThreadInitThunk [0x0x7ff827bfe8d7+23]
+	RtlUserThreadStart [0x0x7ff82956c53c+44]
+"
+426781;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418053;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418746;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+418428;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+418763;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;05/02/2025;0;Sucesso
+417547;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;3;Sucesso
+418259;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+418574;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/22/2025;0;Sucesso
+417301;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/19/2025;0;Sucesso
+428702;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+418084;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+417887;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+418626;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/15/2025;0;Sucesso
+417064;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/28/2025;0;Sucesso
+417317;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417845;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/20/2025;0;Sucesso
+418012;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+417196;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;12/10/2025;3;Sucesso
+417724;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;3;Sucesso
+418771;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+417042;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+417184;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/15/2025;0;Sucesso
+418856;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+417216;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;07/29/2025;0;Sucesso
+418037;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+418156;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418747;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+417793;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+418101;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+417791;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417698;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;03/10/2025;0;Sucesso
+417677;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+418346;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/30/2025;0;Sucesso
+417152;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+417882;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+417272;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/20/2025;0;Sucesso
+417557;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+423234;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+417834;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+417952;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;05/10/2025;3;Sucesso
+417466;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/19/2025;0;Sucesso
+423254;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/27/2025;0;Sucesso
+417827;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;06/01/2025;0;Sucesso
+418278;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418749;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/18/2025;0;Sucesso
+417883;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/19/2025;0;Sucesso
+417699;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+417575;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;3;Sucesso
+417491;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418515;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+417308;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+417344;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+417094;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/10/2025;0;Sucesso
+417988;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;3;Sucesso
+417998;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;03/01/2025;0;Sucesso
+417963;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+418133;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418615;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;04/08/2025;0;Sucesso
+418816;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+430086;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+430073;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/21/2025;9;Sucesso
+430079;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+430061;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;08/10/2025;0;Sucesso
+430067;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+430075;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+430070;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+430076;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+430072;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/13/2025;0;Sucesso
+430081;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;3;Sucesso
+430088;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+430071;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+429978;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/14/2025;0;Sucesso
+418507;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/04/2025;0;Sucesso
+444831;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;3;Sucesso
+418347;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/22/2025;0;Sucesso
+442051;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+445207;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;03/10/2025;0;Sucesso
+423291;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+446486;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;6;Sucesso
+434730;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/20/2025;0;Sucesso
+439673;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+445195;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/15/2025;0;Sucesso
+446481;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;0;Sucesso
+442475;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/14/2025;0;Sucesso
+423293;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;11/10/2025;0;Sucesso
+438005;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/10/2025;0;Sucesso
+442378;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/14/2025;0;Sucesso
+446512;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;0;Sucesso
+418088;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+434622;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/15/2025;0;Sucesso
+418499;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/15/2025;0;Sucesso
+442407;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/30/2025;0;Sucesso
+442398;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;03/10/2025;0;Sucesso
+442485;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;03/10/2025;0;Sucesso
+446520;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+439671;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;07/10/2025;0;Sucesso
+442531;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;11/10/2025;0;Sucesso
+442679;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/15/2025;0;Sucesso
+442419;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+433829;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+423247;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/15/2025;0;Sucesso
+440766;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+442491;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+442412;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/19/2025;0;Sucesso
+442514;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;06/10/2025;0;Sucesso
+423340;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/18/2025;0;Sucesso
+438006;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;3;Sucesso
+444836;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;3;Sucesso
+433262;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/18/2025;0;Sucesso
+423296;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+431460;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/20/2025;0;Sucesso
+446480;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/15/2025;6;Sucesso
+442477;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/29/2025;9;Sucesso
+442488;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;11/10/2025;0;Sucesso
+443279;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;12/10/2025;0;Sucesso
+442517;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/10/2025;6;Sucesso
+418441;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/23/2025;0;Sucesso
+446149;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/26/2025;0;Sucesso
+446065;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;0;Sucesso
+444459;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+423360;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/19/2025;3;Sucesso
+434323;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/10/2025;0;Sucesso
+423349;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/15/2025;0;Sucesso
+423279;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/29/2025;0;Sucesso
+442423;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+442479;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;07/10/2025;3;Sucesso
+441244;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;01/10/2025;0;Sucesso
+430374;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/29/2025;0;Sucesso
+418153;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/10/2025;3;Sucesso
+434334;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+442494;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/10/2025;6;Sucesso
+442515;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/17/2025;3;Sucesso
+441243;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/10/2025;6;Sucesso
+434189;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;0;Sucesso
+446517;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+444460;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;0;Sucesso
+444833;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/15/2025;0;Sucesso
+445219;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+433827;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/17/2025;0;Sucesso
+434620;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/19/2025;0;Sucesso
+423213;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+434190;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+423237;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/17/2025;0;Sucesso
+442400;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/10/2025;0;Sucesso
+440681;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;11/10/2025;0;Sucesso
+445211;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;0;Sucesso
+438182;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+442393;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/18/2025;0;Sucesso
+442399;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;0;Sucesso
+434714;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/19/2025;0;Sucesso
+446514;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/19/2025;0;Sucesso
+442047;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;0;Sucesso
+442413;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+446066;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+434205;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;0;Sucesso
+442427;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/30/2025;0;Sucesso
+445212;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;04/10/2025;0;Sucesso
+434204;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/26/2025;0;Sucesso
+445210;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;0;Sucesso
+444457;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+440679;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/15/2025;0;Sucesso
+445201;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/13/2025;0;Sucesso
+446483;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/15/2025;0;Sucesso
+445204;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/18/2025;0;Sucesso
+442417;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;3;Sucesso
+431456;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+442421;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+418099;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+442406;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;0;Sucesso
+442405;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/22/2025;0;Sucesso
+444461;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/18/2025;0;Sucesso
+438183;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;03/10/2025;0;Sucesso
+423321;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;03/10/2025;0;Sucesso
+446510;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;3;Sucesso
+431390;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/22/2025;0;Sucesso
+423229;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/19/2025;0;Sucesso
+423295;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/10/2025;6;Sucesso
+438180;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;3;Sucesso
+442509;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/29/2025;0;Sucesso
+442891;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/26/2025;0;Sucesso
+442425;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+442476;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+446414;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;0;Sucesso
+434324;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+438155;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/15/2025;0;Sucesso
+423318;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/15/2025;6;Sucesso
+434320;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;0;Sucesso
+442426;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;3;Sucesso
+437780;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+442408;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+434514;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+423259;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+445193;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/15/2025;0;Sucesso
+443423;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;0;Sucesso
+443424;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/15/2025;0;Sucesso
+440680;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/17/2025;0;Sucesso
+445203;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/30/2025;3;Sucesso
+442513;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/14/2025;6;Sucesso
+446550;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/15/2025;0;Sucesso
+442420;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;0;Sucesso
+434282;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;11/10/2025;0;Sucesso
+434283;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/15/2025;0;Sucesso
+446516;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/15/2025;0;Sucesso
+446378;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;3;Sucesso
+441887;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+431463;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;0;Sucesso
+442478;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+423281;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;6;Sucesso
+445206;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+442410;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;12/10/2025;3;Sucesso
+434713;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/30/2025;0;Sucesso
+445214;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;06/10/2025;0;Sucesso
+444218;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;0;Sucesso
+418593;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;0;Sucesso
+442394;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;0;Sucesso
+446515;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/17/2025;3;Sucesso
+444458;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/15/2025;3;Sucesso
+434357;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;0;Sucesso
+441888;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;0;Sucesso
+433263;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+438181;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+434321;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/15/2025;9;Sucesso
+417019;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;0;Sucesso
+423211;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+431457;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;02/10/2025;9;Sucesso
+426749;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/29/2025;0;Sucesso
+437779;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;0;Sucesso
+438008;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;10/10/2025;3;Sucesso
+431462;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/24/2025;0;Sucesso
+446413;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/25/2025;6;Sucesso
+446487;nan;nan;nan;nan;nan;nan;;nan;nan;nan;nan;09/16/2025;0;Sucesso
